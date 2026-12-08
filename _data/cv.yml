@@ -1,0 +1,79 @@
+# CV rendered at /cv/ (RenderCV-style format).
+# Lines marked TODO need your details; dates can be YYYY or YYYY-MM.
+cv:
+  name: Alysson Amaral da Silva
+  label: Senior Data Scientist · Ph.D. Student in Computer Science
+  location: Brazil
+  # email: you@example.com # TODO
+  summary: Data scientist and researcher working on fraud prevention in industry and on deep learning and reinforcement learning in academia.
+
+  social_networks:
+    - network: GitHub
+      username: alyssonamaral
+    # - network: LinkedIn
+    #   username: # TODO
+
+  sections:
+    Education:
+      - institution: Federal University of Paraná (UFPR)
+        location: Curitiba, Brazil
+        url: https://web.inf.ufpr.br/
+        area: Computer Science
+        studyType: Ph.D.
+        start_date: 2026-07
+        end_date: present
+
+      - institution: Federal University of Paraná (UFPR)
+        location: Curitiba, Brazil
+        url: https://web.inf.ufpr.br/
+        area: Computer Science
+        studyType: M.Sc.
+        # start_date: # TODO
+        end_date: 2026-06
+        highlights:
+          - "Dissertation: deep reinforcement learning for node ordering in autoregressive graph generation models. Advisor: André Luís Vignatti."
+
+      - institution: Federal University of Mato Grosso do Sul (UFMS)
+        area: Data Science
+        studyType: B.Sc.
+        # start_date: # TODO
+        # end_date: # TODO
+
+      - institution: FESCG
+        area: Computer Science
+        studyType: B.Sc.
+        # start_date: # TODO
+        # end_date: # TODO
+
+    Experience:
+      - company: Signifyd
+        position: Senior Data Scientist
+        location: Remote
+        start_date: 2025-09
+        end_date: present
+        summary: Fraud prevention for e-commerce.
+
+      - company: iFood
+        # position: # TODO
+        # start_date: # TODO
+        # end_date: # TODO
+
+      - company: Grupo Boticário
+        # position: # TODO
+        # start_date: # TODO
+        # end_date: # TODO
+
+    Publications:
+      - title: "Learning to Order: GNN-Based Deep Reinforcement Learning Policies for Autoregressive Graph Models"
+        authors:
+          - Alysson Amaral da Silva
+          - André Luís Vignatti
+        publisher: Intelligent Systems (BRACIS 2026), LNCS vol. 17105, Springer
+        releaseDate: 2026-09-30
+        url: https://doi.org/10.1007/978-3-032-39882-6_10
+
+    Languages:
+      - name: Portuguese
+        summary: Native
+      - name: English
+        summary: "TODO" # e.g. Fluent
