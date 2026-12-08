@@ -1,17 +1,24 @@
-# CV rendered at /cv/ (RenderCV-style format).
-# Lines marked TODO need your details; dates can be YYYY or YYYY-MM.
+# CV rendered at /cv/ (RenderCV-style format). Dates can be YYYY or YYYY-MM.
+# The downloadable PDF lives at assets/pdf/cv.pdf — keep both in sync.
 cv:
   name: Alysson Amaral da Silva
   label: Senior Data Scientist · Ph.D. Student in Computer Science
   location: Brazil
-  # email: you@example.com # TODO
-  summary: Data scientist and researcher working on fraud prevention in industry and on deep learning and reinforcement learning in academia.
+  email: alysson.amaral@outlook.com
+  summary: >-
+    Senior Data Scientist with 6+ years in data science teams in fraud prevention, credit risk, anomaly detection and finance
+    across e-commerce, food delivery and retail. Built production models serving 30M+ requests and supporting over USD 1B in revenue.
+    Ph.D. candidate in Computer Science researching graph generation and nonlinear learning machines.
 
   social_networks:
     - network: GitHub
       username: alyssonamaral
-    # - network: LinkedIn
-    #   username: # TODO
+    - network: LinkedIn
+      username: alyssonamaral
+    - network: ORCID
+      username: 0000-0001-5941-9875
+    - network: Google Scholar
+      username: MvaaHGQAAAAJ
 
   sections:
     Education:
@@ -22,46 +29,60 @@ cv:
         studyType: Ph.D.
         start_date: 2026-07
         end_date: present
+        highlights:
+          - Research on nonlinear relations in learning machines (neural networks as dynamical systems).
 
       - institution: Federal University of Paraná (UFPR)
         location: Curitiba, Brazil
         url: https://web.inf.ufpr.br/
         area: Computer Science
         studyType: M.Sc.
-        # start_date: # TODO
+        start_date: 2024-07
         end_date: 2026-06
         highlights:
-          - "Dissertation: deep reinforcement learning for node ordering in autoregressive graph generation models. Advisor: André Luís Vignatti."
+          - "Dissertation: deep reinforcement learning for node-ordering strategies in autoregressive graph generation. Advisor: André Luís Vignatti."
+          - "GPA: 3.8/4.0"
 
       - institution: Federal University of Mato Grosso do Sul (UFMS)
         area: Data Science
         studyType: B.Sc.
-        # start_date: # TODO
-        # end_date: # TODO
+        start_date: 2022-07
+        end_date: 2025-03
+        highlights:
+          - "GPA: 3.8/4.0"
 
       - institution: FESCG
         area: Computer Science
         studyType: B.Sc.
-        # start_date: # TODO
-        # end_date: # TODO
 
     Experience:
       - company: Signifyd
-        position: Senior Data Scientist
-        location: Remote
+        position: Senior Data Scientist, Risk LATAM
         start_date: 2025-09
         end_date: present
-        summary: Fraud prevention for e-commerce.
+        highlights:
+          - Lead the Data Science team for Risk in Latin America.
+          - Build fraud and anomaly-detection models, graph-based models and LLM-powered reasoning workflows.
+          - Develop and maintain production pipelines on Databricks and AWS.
 
       - company: iFood
-        # position: # TODO
-        # start_date: # TODO
-        # end_date: # TODO
+        position: Senior Data Scientist, Finance
+        start_date: 2025-03
+        end_date: 2025-09
+        highlights:
+          - Led the Finance Data Science team.
+          - Built models for GMV forecasting, credit risk, collections, churn and fraud, plus AI agents for the legal team.
+          - Developed production pipelines on Databricks and AWS.
 
       - company: Grupo Boticário
-        # position: # TODO
-        # start_date: # TODO
-        # end_date: # TODO
+        position: Senior Data Scientist, Finance & E-commerce
+        start_date: 2023-02
+        end_date: 2025-03
+        highlights:
+          - Led the Data Science team responsible for finance AI products for e-commerce.
+          - Applied deep learning, regression models and Graph Neural Networks to financial problems.
+          - Deployed transactional models as APIs on Google Cloud Platform.
+          - Worked directly with stakeholders to prioritize demands for each delivery cycle.
 
     Publications:
       - title: "Learning to Order: GNN-Based Deep Reinforcement Learning Policies for Autoregressive Graph Models"
@@ -72,8 +93,27 @@ cv:
         releaseDate: 2026-09-30
         url: https://doi.org/10.1007/978-3-032-39882-6_10
 
+      - title: Toward Nonlinear Relations in Learning Machines
+        authors:
+          - Alysson Amaral da Silva
+          - André Luís Vignatti
+        publisher: WPCCG 2026
+        releaseDate: 2026
+
+    Skills:
+      - name: Programming
+        summary: Python, R, SQL, C++, JavaScript, Lua
+      - name: ML & Deep Learning
+        summary: scikit-learn, TensorFlow, Keras, PyTorch, Graph Neural Networks, LLMs & AI agents
+      - name: Data & Cloud
+        summary: Databricks, Spark, Hadoop, AWS, Google Cloud Platform, MongoDB, SQL Server, pandas, NumPy
+      - name: Methods
+        summary: A/B testing, experimental design, hypothesis testing, time series, anomaly detection, ETL pipelines, APIs, Git
+
     Languages:
       - name: Portuguese
         summary: Native
       - name: English
-        summary: "TODO" # e.g. Fluent
+        summary: Fluent
+      - name: Spanish
+        summary: Elementary
