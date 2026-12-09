@@ -2,7 +2,7 @@
 ---
 
 @inproceedings{dasilva2026learning,
-  abbr        = {BRACIS},
+  abbr        = {Conference Paper},
   bibtex_show = {true},
   selected    = {true},
   title       = {Learning to Order: GNN-Based Deep Reinforcement Learning Policies for Autoregressive Graph Models},
@@ -13,14 +13,19 @@
   publisher   = {Springer},
   year        = {2026},
   doi         = {10.1007/978-3-032-39882-6_10},
-  html        = {https://link.springer.com/chapter/10.1007/978-3-032-39882-6_10}
+  html        = {https://link.springer.com/chapter/10.1007/978-3-032-39882-6_10},
+  pdf         = {amaral-vignatti-2026-learning-to-order.pdf},
+  abstract    = {Sequential graph generative models rely on graph linearization to convert permutation-invariant objects into ordered construction sequences. This ordering directly shapes the likelihood factorization, decision ambiguity, and overall generation quality. In this paper, we treat node ordering as a learnable component of sequential graph generation rather than as a fixed preprocessing choice. We formulate node ordering as a graph-conditioned Markov decision process and propose Attention RL ordering, a Deep Reinforcement Learning policy parameterized by an attention-based Graph Neural Network. The policy constructs permutations one node at a time from the topology of the input graph and is optimized with a policy-gradient objective inside an alternating loop, where rewards are defined by the quality of graphs produced by the downstream generator. We evaluate the method on Barab{\'a}si--Albert graphs and compare it against representative deterministic orderings. The results show that Attention RL ordering substantially strengthens the learned-serialization pipeline, achieving perfect size validity, near-perfect connectivity, realistic graph sizes, and competitive hub-oriented statistics.}
 }
 
 @inproceedings{dasilva2026nonlinear,
-  abbr        = {WPCCG},
+  abbr        = {Conference Paper},
   bibtex_show = {true},
+  selected    = {true},
   title       = {Toward Nonlinear Relations in Learning Machines},
   author      = {da Silva, Alysson Amaral and Vignatti, Andr{\'e} Lu{\'i}s},
   booktitle   = {WPCCG 2026},
-  year        = {2026}
+  year        = {2026},
+  pdf         = {amaral-vignatti-2026-nonlinear-relations.pdf},
+  abstract    = {Deep learning is built on linear relations: affine neurons with fixed activations, and backpropagation as a linear recursion. Viewing neural networks as dynamical systems, we outline a research agenda in which the relations themselves become nonlinear, with linearity as a recoverable special case. In the forward pass, we replace affine layers with polynomial relations and ask which dynamics they can represent and how they relate to Koopman lifts. In the backward pass, we study nonlinear error and update rules, separating convergence from dynamical stability. As a first step, we set analytical targets linking the parameters of these relations to chaotic behavior.}
 }

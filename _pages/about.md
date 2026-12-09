@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg # replace assets/img/prof_pic.jpg with your photo
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Brazil</p>
+    <p><a href='mailto:alysson.amaral@ufpr.br'>alysson.amaral@ufpr.br</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -25,10 +25,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Senior Data Scientist at [Signifyd](https://www.signifyd.com/), where I work on fraud prevention, and a Ph.D. student in Computer Science at the [Federal University of Paraná (UFPR)](https://web.inf.ufpr.br/), where I also completed my M.Sc. working with André Luís Vignatti.
+I am a Senior Data Scientist at [Signifyd](https://www.signifyd.com/) and a Ph.D. student in Computer Science at the [Federal University of Paraná (UFPR)](https://web.inf.ufpr.br/), advised by André Luís Vignatti.
 
-My research sits between deep learning and theory. In my M.Sc., I studied **deep reinforcement learning for node ordering in autoregressive graph generation models**, using GNN-based policies to learn the order in which a graph is built. In my Ph.D., I am interested in **nonlinear relations in learning machines**: viewing neural networks as dynamical systems and exploring connections with polynomial layer relations and Koopman operator theory.
-
-Before Signifyd, I worked in industry at [iFood](https://www.ifood.com.br/) and [Grupo Boticário](https://www.grupoboticario.com.br/), across fraud prevention, e-commerce, and retail. I hold bachelor's degrees in Data Science from the Federal University of Mato Grosso do Sul (UFMS) and in Computer Science from FESCG.
-
-I also [write here](/blog/) about machine learning, math, and other things I find interesting.
+My Ph.D. research is on the **statistical predictability of chaos**. A chaotic system cannot be predicted trajectory by trajectory, yet its long-term statistics are often perfectly stable. I study when those statistics can be computed by an algorithm with guaranteed precision, and at what cost, drawing on computable analysis, ergodic theory and dynamical systems, from maps of the interval to area-preserving maps and Hamiltonian flows. More on the [research](/research/) page.
