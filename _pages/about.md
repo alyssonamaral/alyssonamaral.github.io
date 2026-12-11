@@ -12,7 +12,7 @@ profile:
     <p><a href='mailto:alysson.amaral@ufpr.br'>alysson.amaral@ufpr.br</a></p>
 
 selected_papers: false # rendered in the body below, to control section order
-social: true # includes social icons at the bottom of the page
+social: false # social icons are in the navbar (top-left) instead
 
 # news, selected papers and latest posts are rendered in the body below (in that order);
 # the layout's own sections are disabled, but their settings are still read by the includes.

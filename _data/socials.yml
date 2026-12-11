@@ -1,9 +1,9 @@
-# Social links shown on the about page, in this order.
+# Social links: shown as icons at the top-left of the about page (enable_navbar_social in _config.yml), in this order.
 # Full list of supported keys: https://github.com/george-gca/jekyll-socials
 cv_pdf: /assets/pdf/cv.pdf
 email: alysson.amaral@outlook.com
-github_username: alyssonamaral
-linkedin_username: alyssonamaral
 scholar_userid: MvaaHGQAAAAJ
 orcid_id: 0000-0001-5941-9875
-rss_icon: true # RSS feed for the blog
+# github_username: alyssonamaral
+# linkedin_username: alyssonamaral
+# rss_icon: true # RSS feed for the blog

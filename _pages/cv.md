@@ -3,7 +3,7 @@ layout: null
 permalink: /cv/
 title: CV
 nav: true
-nav_order: 4
+nav_order: 5
 sitemap: false
 # The navbar "CV" tab lands here and is sent straight to the PDF.
 # To update the CV, replace assets/pdf/cv.pdf.
